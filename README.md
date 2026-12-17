@@ -2,6 +2,11 @@
 
 Thank you for testing **Par**.
 
+# What is Par
+- Par is a cross-platform social wellness app for staying connected with a close circle.
+- It lets friends share live daily steps, battery levels, and quick statuses through a private, customizable feed.
+- Users can set a “Daily Par” step goal and control exactly what they share, with friend-specific privacy settings.
+
 ## 📱 Requirements
 
 - Android 8.0 or newer
