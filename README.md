@@ -60,7 +60,7 @@ Please include:
 - Screenshots or a short recording
 - Relevant error messages
 
-Submit bugs through the repository’s **Issues** page or Discord:
+Submit bugs through the repository’s **Issues** page or Discord or within the App:
 
 - **[Par Discord](https://discord.gg/XeZrhEekMq)**
 
