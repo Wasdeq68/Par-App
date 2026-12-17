@@ -1,63 +1,55 @@
-# Par - Android Testing Guide
+# 🤝 Par - Android Testing Guide
 
 Thank you for testing **Par**.
 
-## Requirements
+## 📱 Requirements
 
 - Android 8.0 or newer
 - Android Health Connect installed
 - Internet access
-- A Google account or another supported sign-in method
+- A Google account or supported sign-in method
 - Approximately 150 MB of available storage
 
-## Install the APK
+## 📥 Install the APK
 
-1. Download the Par APK from the latest release.
+1. Download the latest Par APK.
 2. Open the downloaded file.
-3. Android may ask you to allow installs from the app that downloaded it.
-4. Tap **Allow**, then tap **Install**.
-5. Open the app and follow the onboarding instructions.
+3. Allow installation from the app used to download it.
+4. Tap **Install**.
+5. Open Par and follow the onboarding instructions.
 
-Do not download APK files for Par from third-party websites.
+> ⚠️ Only download APK files from the official repository or distribution page.
 
-## Permissions
+## 🔐 Permissions
 
-Par may ask for:
+Par may request:
 
-- **Health Connect:** To read daily step totals
+- **Health Connect:** To read your daily step total
 - **Notifications:** To show app reminders
 - **Photos:** To allow profile-picture selection
 
-You can change or revoke permissions in Android Settings at any time.
+You can change permissions in Android Settings.
 
-## Test Accounts
-
-Use a unique test account or create a separate account if the app requests sign-in.
-
-Do not enter real passwords or sensitive personal information into test builds.
-
-## Testing Checklist
+## 🧪 Testing Checklist
 
 Please test:
 
-- Sign in and sign out
-- Account creation
+- Sign up and sign in
+- Sign out
 - Daily step syncing
 - Health Connect permissions
 - Profile editing
 - Profile pictures
-- Friend invitations
-- Friend requests
+- Friend invitations and requests
 - Privacy settings
 - Background updates
-- App behavior after closing and reopening
-- Push-to-background and return-to-app behavior
-- Device rotation and app switching
-- Unstable or low-connectivity internet
+- Closing and reopening the app
+- Switching between apps
+- Low or unstable internet connections
 
-## Report a Bug
+## 🐛 Report a Bug
 
-Include:
+Please include:
 
 - Android version
 - Phone manufacturer and model
@@ -65,23 +57,25 @@ Include:
 - Steps to reproduce the issue
 - What you expected
 - What actually happened
-- Screenshots or a short screen recording
-- A screenshot of the relevant error, if shown
+- Screenshots or a short recording
+- Relevant error messages
 
-Submit issues to the repository’s **Issues** page.
+Submit bugs through the repository’s **Issues** page or Discord:
 
-Before opening a new issue, check whether the same bug has already been reported.
+- **[Par Discord](https://discord.gg/XeZrhEekMq)**
 
-## Known Limitations
+Please search existing issues before opening a duplicate.
 
-- This APK is an Android test build intended for internal testing.
-- iOS testing is not currently available.
-- Test builds may contain incomplete features or known bugs.
-- Test accounts and data may be reset during development.
-- Health Connect data depends on the health apps installed and their permissions.
+## ℹ️ Known Limitations
 
-## Privacy
+- This APK is an Android test build.
+- iOS testing is currently unavailable.
+- Test builds may contain incomplete features or bugs.
+- Test account data may be reset during development.
+- Health data availability depends on the installed apps and their permissions.
 
-Only provide the minimum information required for testing.
+## 🔒 Privacy
 
-Do not post passwords, authentication codes, private keys, personal health data, or private account details in public issues or screenshots.
+Use test accounts where possible.
+
+Do not publicly post passwords, authentication codes, private API keys, personal health data, or private account details in issues, screenshots, or Discord.
